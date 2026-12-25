@@ -1,6 +1,6 @@
 # Simulateur de MotoGP
 
-Version : 1.0.0 (2026-12-25)
+Version : 1.0.1 (2026-12-25)
 
 Ancien nom : Moto GP. Grand Prix moto dans le navigateur.
 
@@ -8,7 +8,7 @@ Simulation de MotoGP dans le navigateur (Three.js r186 via `assets/three-compat.
 
 ## Lancer
 
-Lancer : depuis `public/web/`, `npx --yes http-server . -p 5180 -c-1 -o`, puis http://localhost:5180/loisirs/simulateur-motogp/ (configuration `site` de `public/web/.claude/launch.json`).
+Lancer : depuis `public/web/`, `python -m http.server 8000`, puis http://localhost:8000/loisirs/simulateur-motogp/ (ou entrée `site` de `public/web/.claude/launch.json`, port 5180).
 
 Raccourci de test : `index.html#race,mugello` (modes `race|tt|practice|champ`, météo `rain|cloud|dynamic`, `night`, `rolling`, circuit `mugello|assen|phillip|jerez|lemans|sachsen|silverstone|cota`).
 
